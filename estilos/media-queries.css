@@ -13,17 +13,24 @@
     }
 
     div.img {
+        background-size: 142%;
         background-image:url(../imagens/pexels-julia-ostrouch-2147803074-29780118.jpg);
         float: left;
         width: 40%;
         height: 110%;
     }
 
+    section#login:hover .img {
+        background-size: 150%;
+    }
+
+
     div.formularios {
         float: right;
         width: 60%;
         height: 100%;
 
+        padding: 40px;
         margin-top: 45px;
     }
 
@@ -83,6 +90,8 @@
         width: 50%;
         height: 100%;
 
+        padding: 40px;
+
         margin-top: 45px;
     }
 
@@ -111,5 +120,9 @@
 
     span.material-symbols-outlined{
         padding-left: 18px;
+    }
+
+    section#login:hover .img {
+        background-size: 105%;
     }
 }
