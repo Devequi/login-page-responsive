@@ -1,0 +1,115 @@
+@media screen and (min-width: 768px) and (max-width: 992px) {
+
+    body{
+        background-image:url(../imagens/pexels-julia-ostrouch-2147803074-29780118.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: bottom center;
+        backdrop-filter: blur(8px);
+    }
+
+    section#login {
+        width: 90vw;
+    }
+
+    div.img {
+        background-image:url(../imagens/pexels-julia-ostrouch-2147803074-29780118.jpg);
+        float: left;
+        width: 40%;
+        height: 110%;
+    }
+
+    div.formularios {
+        float: right;
+        width: 60%;
+        height: 100%;
+
+        margin-top: 45px;
+    }
+
+    div.formularios h1 {
+        font-size: 2em;
+        margin-bottom: 12px;
+    }
+
+    div.formularios p {
+        font-size: 1.1em;
+    }
+
+   .campo {
+        height: 50px;
+        margin-top: 20px;
+   }
+
+    input[type="submit"]{
+        font-size: 1.1em;
+        margin-top: 25px;
+    }
+
+    .material-symbols-outlined {
+        font-size: 17px ;
+    }
+
+    span.material-symbols-outlined{
+        padding-left: 18px;
+    }
+
+    
+}
+
+@media screen and (min-width: 992px)  {
+
+    body{
+        background-image:url(../imagens/pexels-julia-ostrouch-2147803074-29780118.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: bottom center;
+        backdrop-filter: blur(8px);
+    }
+
+    section#login {
+        width: 980px;
+    }
+
+    div.img {
+        background-image: url(../imagens/pexels-julia-ostrouch-2147803074-29780118.jpg);
+        float: right;
+        width: 50%;
+        height: 110%;
+    }
+
+    div.formularios {
+        float: left;
+        width: 50%;
+        height: 100%;
+
+        margin-top: 45px;
+    }
+
+    div.formularios h1 {
+        font-size: 2em;
+        margin-bottom: 12px;
+    }
+
+    div.formularios p {
+        font-size: 1.1em;
+    }
+
+    .campo {
+        height: 50px;
+        margin-top: 20px;
+   }
+
+    input[type="submit"]{
+        font-size: 1.1em;
+        margin-top: 25px;
+    }
+
+     .material-symbols-outlined {
+        font-size: 17px ;
+    }
+
+    span.material-symbols-outlined{
+        padding-left: 18px;
+    }
+}

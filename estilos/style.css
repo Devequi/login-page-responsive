@@ -1,0 +1,216 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+:root {
+    --cor1: #aaaaaa;
+    --cor2: #b19d1e;
+    --cor3: #0f0f0f;
+    --sombra: #0f0f0f;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+   
+    background-color: rgb(43, 43, 43);
+  
+
+   
+}
+
+/*
+==========================================================
+======      MAIN
+==========================================================
+
+*/
+
+main {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+/*
+==========================================================
+======      SECTION
+==========================================================
+
+*/
+
+section#login {
+    width: 300px;
+    height: 500px;
+    background-color: var(--sombra);
+    color: var(--cor1);
+
+    transition-timing-function: ease;
+    transition: width 1s, height 1s;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    border-radius: 20px;
+    
+    overflow: hidden;
+    box-shadow: 7px 7px 40px var(--sombra);
+}
+
+/*
+==========================================================
+======      DIV - IMG
+==========================================================
+
+*/
+
+
+div.img { 
+    display: block;
+
+    background-image: linear-gradient(to top,rgba(15, 15, 15, 1) 2%, rgba(29, 119, 253, 0) 100%), url(../imagens/pexels-julia-ostrouch-2147803074-29780118.jpg);
+
+    background-size: cover;
+    background-position: bottom center;
+
+    margin-top: -18px;
+
+    padding: 0;
+    height: 240px;
+    width: 100%;
+ 
+}
+
+/*
+==========================================================
+======      DIV - FORMULARIOS
+==========================================================
+
+*/
+
+div.formularios {
+    display: block;
+
+    text-align: justify;
+    padding: 20px;
+    
+}
+
+div.formularios h1,
+div.formularios p {
+    text-align: center;
+}
+
+div.formularios h1 {
+    color: var(--cor2);
+    font-size: 2em;
+    margin-top: -18px;
+    margin-bottom: 4px;
+}
+
+div.formularios p {
+    display: block;
+    font-size: 1em;
+    margin-bottom: 7px;
+}
+
+/*
+==========================================================
+======      ICONES
+==========================================================
+
+*/
+
+.material-symbols-outlined {
+    font-size: 14px ;
+
+    color: var(--cor2);
+
+    font-variation-settings:
+    'FILL' 1,
+    'wght' 700,
+    'GRAD' 0,
+    'opsz' 24;
+}
+
+/*
+==========================================================
+======      INPUTS
+==========================================================
+
+*/
+
+input[type="email"],input[type="password"]  {
+    padding-left: 10px;
+    width: 90%;
+    height: 100%;
+    color: aliceblue;
+    border: 0;
+    background-color: #1f1f1f;
+
+    border-radius: 10px;
+}
+
+input[type="password"] {
+    margin-bottom: 10px;
+}
+
+input[type="submit"]{
+    cursor: pointer;
+    margin: auto;
+    width: 50%;
+    border: 0;
+    display: block;
+    padding: 5px;
+    background-color: #444444;
+    color: var(--cor1);
+    transition: 0.3s ease;
+}
+
+input[type="submit"]:hover{
+    color: rgb(54, 54, 54);
+    background-color: #949494;
+}
+
+/*
+==========================================================
+======      Href
+==========================================================
+
+*/
+
+a {
+    color: var(--cor2);
+    text-decoration: none;
+    display: block;
+    text-align: right;
+    font-size: 0.8em;
+}
+
+a:visited {
+    color: #55502e;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+span.material-symbols-outlined {
+    text-align: center;
+    padding-left: 8px;
+    width: 8%;
+    transform: translateY(2px);
+}
+
+.campo {
+    border-radius: 10px;
+    height: 25px;
+    margin-bottom: 6px;
+    background-color: #1f1f1f;
+}
